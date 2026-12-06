@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T08:30:03+00:00",
+ "generatedAt": "2026-12-06T17:25:43+00:00",
  "sources": [
   {
    "id": "gtrends-ph",
@@ -111,7 +111,7 @@
    "category": "disaster",
    "region": "PH",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "id": "fx-usd-php",
@@ -156,8 +156,8 @@
  ],
  "items": [
   {
-   "title": "pba schedule",
-   "url": "https://www.google.com/search?q=pba+schedule",
+   "title": "coloros 17 december rollout schedule",
+   "url": "https://www.google.com/search?q=coloros+17+december+rollout+schedule",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -166,63 +166,63 @@
    "extra": {
     "traffic": "200+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "office of the ombudsman",
-   "url": "https://www.google.com/search?q=office+of+the+ombudsman",
+   "title": "spurs vs arsenal",
+   "url": "https://www.google.com/search?q=spurs+vs+arsenal",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "traffic": "500+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "ukraine",
-   "url": "https://www.google.com/search?q=ukraine",
+   "title": "jacky jie cai liang",
+   "url": "https://www.google.com/search?q=jacky+jie+cai+liang",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "traffic": "200+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "sctex",
-   "url": "https://www.google.com/search?q=sctex",
+   "title": "walang pasok december 7",
+   "url": "https://www.google.com/search?q=walang+pasok+december+7",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "traffic": "200+"
+    "traffic": "1000+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "lottery",
-   "url": "https://www.google.com/search?q=lottery",
+   "title": "nuis",
+   "url": "https://www.google.com/search?q=nuis",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "traffic": "1000+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "petition",
-   "url": "https://www.google.com/search?q=petition",
+   "title": "power outage",
+   "url": "https://www.google.com/search?q=power+outage",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -231,50 +231,50 @@
    "extra": {
     "traffic": "200+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "jazz vs bucks",
-   "url": "https://www.google.com/search?q=jazz+vs+bucks",
+   "title": "athletic vs real madrid",
+   "url": "https://www.google.com/search?q=athletic+vs+real+madrid",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "traffic": "1000+"
+    "traffic": "2000+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "philippine news agency",
-   "url": "https://www.google.com/search?q=philippine+news+agency",
+   "title": "f1 live",
+   "url": "https://www.google.com/search?q=f1+live",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "traffic": "2000+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "david benavidez",
-   "url": "https://www.google.com/search?q=david+benavidez",
+   "title": "december 7 holiday",
+   "url": "https://www.google.com/search?q=december+7+holiday",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "traffic": "500+"
+    "traffic": "5000+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "cedric coward",
-   "url": "https://www.google.com/search?q=cedric+coward",
+   "title": "bui ngoc dan thy",
+   "url": "https://www.google.com/search?q=bui+ngoc+dan+thy",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -283,7 +283,7 @@
    "extra": {
     "traffic": "500+"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Nidal Hasan",
@@ -296,7 +296,7 @@
    "extra": {
     "views": 525694
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Eetha",
@@ -309,7 +309,7 @@
    "extra": {
     "views": 156287
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Michael Caine",
@@ -322,7 +322,7 @@
    "extra": {
     "views": 153230
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Ramayana (2026 film)",
@@ -335,7 +335,7 @@
    "extra": {
     "views": 145213
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Deaths in 2026",
@@ -348,7 +348,7 @@
    "extra": {
     "views": 137221
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Warren Buffett",
@@ -361,7 +361,7 @@
    "extra": {
     "views": 134235
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "2009 Fort Hood shooting",
@@ -374,7 +374,7 @@
    "extra": {
     "views": 122878
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Scene (2026 film)",
@@ -387,7 +387,7 @@
    "extra": {
     "views": 119743
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Mike Waltz",
@@ -400,7 +400,7 @@
    "extra": {
     "views": 115128
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Ansel Adams",
@@ -413,7 +413,7 @@
    "extra": {
     "views": 111017
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Blaise Metreweli",
@@ -426,7 +426,7 @@
    "extra": {
     "views": 101764
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Marlyne Barrett",
@@ -439,7 +439,7 @@
    "extra": {
     "views": 99776
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "List of highest-grossing Indian films",
@@ -452,7 +452,7 @@
    "extra": {
     "views": 94881
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": ".xxx",
@@ -465,7 +465,7 @@
    "extra": {
     "views": 94576
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Elizabeth Holmes",
@@ -478,7 +478,7 @@
    "extra": {
     "views": 94515
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Unang Pahina",
@@ -491,7 +491,7 @@
    "extra": {
     "views": 244
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Nathan Garcia",
@@ -504,7 +504,7 @@
    "extra": {
     "views": 196
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Gabriela Silang",
@@ -517,7 +517,7 @@
    "extra": {
     "views": 114
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Raheel Bhyria",
@@ -530,7 +530,7 @@
    "extra": {
     "views": 92
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Ikaw Lamang",
@@ -543,7 +543,7 @@
    "extra": {
     "views": 70
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Gehlee",
@@ -556,7 +556,7 @@
    "extra": {
     "views": 69
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Juancho Gutierrez",
@@ -569,7 +569,7 @@
    "extra": {
     "views": 63
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "José Rizal",
@@ -582,7 +582,7 @@
    "extra": {
     "views": 61
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Chel Diokno",
@@ -595,7 +595,7 @@
    "extra": {
     "views": 56
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Unang Digmaang Pandaigdig",
@@ -608,33 +608,111 @@
    "extra": {
     "views": 49
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Sun, 06 Dec 2026 08:13:55 GMT"
+    "published": "Sun, 06 Dec 2026 10:51:18 GMT"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 2,
    "extra": {
-    "published": "Sat, 05 Dec 2026 21:48:29 GMT"
+    "published": "Sun, 06 Dec 2026 16:08:49 GMT"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 16:45:33 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 4,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 16:45:42 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 5,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 12:17:02 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+   "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 6,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 14:08:35 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "'Cutting contact with my family was devastating, but I found peace'",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 7,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 08:58:29 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Chicago Med star Marlyne Barrett dies aged 48",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 8,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 12:09:52 GMT"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Surfer dies in shark attack in eastern Australia",
@@ -643,11 +721,11 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 3,
+   "rank": 9,
    "extra": {
-    "published": "Sun, 06 Dec 2026 03:04:45 GMT"
+    "published": "Sun, 06 Dec 2026 13:24:41 GMT"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -656,700 +734,531 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 4,
+   "rank": 10,
    "extra": {
     "published": "Sun, 06 Dec 2026 03:21:21 GMT"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 5,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 10:04:08 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 6,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 20:46:13 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 7,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 19:04:15 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Hezbollah says it is launching political campaign to defend its existence",
-   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 8,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 18:55:01 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Trump renames California forest after film star John Wayne",
-   "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 9,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 16:59:38 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Greece tax site temporarily taken offline over cyber-attack",
-   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 10,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 20:16:36 GMT"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+   "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+   "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Sun, 06 Dec 2026 07:15:07 +0000"
+    "published": "Sun, 06 Dec 2026 16:49:47 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-   "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+   "title": "Commission says Manchester City officials misled inquiry into club finances",
+   "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 2,
    "extra": {
-    "published": "Sun, 06 Dec 2026 07:14:50 +0000"
+    "published": "Sun, 06 Dec 2026 16:43:23 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Netanyahu’s embrace of the far right may bring his demise",
-   "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+   "title": "Iran’s ski resort where you can hit the slopes before work",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 3,
    "extra": {
-    "published": "Sun, 06 Dec 2026 07:00:36 +0000"
+    "published": "Sun, 06 Dec 2026 16:40:45 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Children in war zones cannot wait for another anniversary",
-   "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+   "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 4,
    "extra": {
-    "published": "Sun, 06 Dec 2026 06:51:17 +0000"
+    "published": "Sun, 06 Dec 2026 16:35:09 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+   "title": "One killed, 28 wounded in Somalia clashes",
+   "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 5,
    "extra": {
-    "published": "Sun, 06 Dec 2026 06:17:58 +0000"
+    "published": "Sun, 06 Dec 2026 16:31:45 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+   "title": "Jerusalem Daily: Eisenkot poised to announce government",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 6,
    "extra": {
-    "published": "Sun, 06 Dec 2026 05:48:16 +0000"
+    "published": "Sun, 06 Dec 2026 16:06:46 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+   "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 7,
    "extra": {
-    "published": "Sun, 06 Dec 2026 05:45:29 +0000"
+    "published": "Sun, 06 Dec 2026 15:49:09 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Albanian prosecutors probe former defence minister for corruption",
-   "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+   "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 8,
    "extra": {
-    "published": "Sun, 06 Dec 2026 04:11:53 +0000"
+    "published": "Sun, 06 Dec 2026 15:39:18 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-   "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+   "title": "Australians honour Bondi victims one year since mass shooting",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 9,
    "extra": {
-    "published": "Sun, 06 Dec 2026 03:40:01 +0000"
+    "published": "Sun, 06 Dec 2026 15:22:04 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+   "title": "Mugabe’s Secret Genocide | True Crime Reports",
+   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 10,
    "extra": {
-    "published": "Sun, 06 Dec 2026 02:51:02 +0000"
+    "published": "Sun, 06 Dec 2026 14:53:49 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "DAR warns farmers against selling awarded land within 10 years",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011821/dar-warns-farmers-against-selling-awarded-land-within-10-years/story/",
+   "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011848/china-coast-guard-expels-japanese-fishing-boat-from-disputed-waters-says-xinhua/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Sun, 06 Dec 2026 15:00:11 +0800"
+    "published": "Mon, 07 Dec 2026 01:12:50 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "China: Water cannons vs PCG ship off Ilocos Norte was legitimate, restrained",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011818/china-water-cannons-vs-pcg-ship-off-ilocos-norte-was-legitimate-restrained/story/",
+   "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011847/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Sun, 06 Dec 2026 14:29:46 +0800"
+    "published": "Mon, 07 Dec 2026 00:47:06 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Sherwin Gatchalian: No cuts to foreign-assisted projects in 2027 budget",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011817/sherwin-gatchalian-no-cuts-to-foreign-assisted-projects-in-2027-budget/story/",
+   "title": "Cebu Archbishop, bishops request no photos or videos during Holy Mass",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1011846/cebu-archbishop-bishops-request-no-photos-or-videos-during-holy-mass/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Sun, 06 Dec 2026 14:23:04 +0800"
+    "published": "Mon, 07 Dec 2026 00:29:20 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Cold storage facilities in Pangasinan to cut post-harvest losses",
-   "url": "https://www.gmanetwork.com/news/topstories/regions/1011816/cold-storage-facilities-in-pangasinan-to-cut-post-harvest-losses/story/",
+   "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011845/drone-strikes-riyadh-s-faisaliah-tower-no-injuries-reported/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Sun, 06 Dec 2026 14:04:03 +0800"
+    "published": "Mon, 07 Dec 2026 00:28:14 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Sherwin Gatchalian defers to SC on impeachment voting threshold",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011812/sherwin-gatchalian-defers-to-sc-on-impeachment-voting-threshold/story/",
+   "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011844/ukraine-s-zelenskiy-urges-us-to-change-tactics-on-russia/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Sun, 06 Dec 2026 13:15:19 +0800"
+    "published": "Sun, 06 Dec 2026 23:26:35 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Tourist climbing Mt. Pulag suffers hypothermia, rescued via 'ambulansyang de paa'",
-   "url": "https://www.gmanetwork.com/news/topstories/regions/1011811/tourist-climbing-mt-pulag-suffers-hypothermia-rescued-via-ambulansyang-de-paa/story/",
+   "title": "No winners of major lotto games as Ultra Lotto jackpot rises to P663.9 million",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011839/no-winners-of-major-lotto-games-as-ultra-lotto-jackpot-rises-to-p663-9-million/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Sun, 06 Dec 2026 13:01:09 +0800"
+    "published": "Sun, 06 Dec 2026 21:56:55 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Robin Padilla says he's ready to face ethics complaint over P50M bribery claims",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011806/robin-padilla-says-he-s-ready-to-face-ethics-complaint-over-p50m-bribery-claims/story/",
+   "title": "DFA: Formal diplomatic protest filed with Chinese Embassy over maritime incident",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011840/dfa-formal-diplomatic-protest-filed-with-chinese-embassy-over-maritime-incident/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Sun, 06 Dec 2026 11:25:39 +0800"
+    "published": "Sun, 06 Dec 2026 21:45:14 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "US Embassy slams China's 'irresponsible, dangerous' actions vs PCG ship off Ilocos Norte",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011803/us-embassy-slams-china-s-irresponsible-dangerous-actions-vs-pcg-ship-off-ilocos-norte/story/",
+   "title": "IN PHOTOS: Inside the ICC Detention Center",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011838/in-photos-inside-the-icc-detention-center/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Sun, 06 Dec 2026 11:03:19 +0800"
+    "published": "Sun, 06 Dec 2026 21:36:30 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "BFP raises firecracker risks ahead of holiday revelries",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011796/bfp-raises-firecracker-risks-ahead-of-holiday-revelries/story/",
+   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011837/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Sun, 06 Dec 2026 10:28:40 +0800"
+    "published": "Sun, 06 Dec 2026 20:38:46 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "NCRPO prepares security measures as thousands expected to join Dec. 9 rally",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1011793/ncrpo-prepares-security-measures-as-thousands-expected-to-join-dec-9-rally/story/",
+   "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1011833/pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-relief/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Sun, 06 Dec 2026 10:05:14 +0800"
+    "published": "Sun, 06 Dec 2026 20:14:08 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Beth Tamayo looks back on brain tumor surgery, recovery journey",
-   "url": "https://entertainment.inquirer.net/693047/beth-tamayo-looks-back-on-brain-tumor-surgery-recovery-journey",
+   "title": "Love Knots, December 7, 2026",
+   "url": "https://entertainment.inquirer.net/693100/love-knots-december-7-2026",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:21:59 +0800"
+    "published": "Mon, 07 Dec 2026 00:15:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Dance with OPM stars at Newport World Resorts’ The Grand Countdown to 2027",
-   "url": "https://business.inquirer.net/624723/dance-with-opm-stars-at-newport-world-resorts-the-grand-countdown-to-2027",
+   "title": "Two Mt. Pulag trekkers rescued due to hypothermia, ankle injury",
+   "url": "https://newsinfo.inquirer.net/2353157/two-mt-pulag-trekkers-rescued-due-to-hypothermia-ankle-injury",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:12:04 +0800"
+    "published": "Mon, 07 Dec 2026 00:13:13 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "How Makati’s office buildings have come full circle",
-   "url": "https://business.inquirer.net/624578/how-makatis-office-buildings-have-come-full-circle",
+   "title": "Lotto results for Dec. 6, 2026",
+   "url": "https://cebudailynews.inquirer.net/791713/lotto-results-for-dec-6-2026",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:10:04 +0800"
+    "published": "Mon, 07 Dec 2026 00:12:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Six designers shaping the future of Filipino furniture",
-   "url": "https://business.inquirer.net/624776/six-designers-shaping-the-future-of-filipino-furniture",
+   "title": "Tuldok, December 7, 2026",
+   "url": "https://entertainment.inquirer.net/693103/tuldok-december-7-2026",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:05:56 +0800"
+    "published": "Mon, 07 Dec 2026 00:07:33 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Regal Entertainment sets new horror era with 'Haunted Carnival,' other new films",
-   "url": "https://entertainment.inquirer.net/693020/regal-entertainment-sets-new-horror-era-with-haunted-carnival-other-new-films",
+   "title": "Crazy Jhenny, December 7, 2026",
+   "url": "https://entertainment.inquirer.net/693097/crazy-jhenny-december-7-2026",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:05:41 +0800"
+    "published": "Mon, 07 Dec 2026 00:05:04 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Balanghai Pop-Up makes its Cebu debut at Rockwell at IPI Center, showcasing Filipino craftsmanship",
-   "url": "https://cebudailynews.inquirer.net/791627/balanghai-pop-up-makes-its-cebu-debut-at-rockwell-at-ipi-center-showcasing-filipino-craftsmanship",
+   "title": "PBA semis: TNT rallies in 4th to take 2-0 series lead vs Ginebra",
+   "url": "https://sports.inquirer.net/710251/pba-semis-tnt-rallies-in-4th-to-take-2-0-series-lead-vs-ginebra",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Sun, 06 Dec 2026 16:03:51 +0800"
+    "published": "Sun, 06 Dec 2026 23:23:13 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Beyond the boom and bust",
-   "url": "https://business.inquirer.net/624739/beyond-the-boom-and-bust",
+   "title": "Maynilad interested in Baguio sewage rehab, says Magalong",
+   "url": "https://newsinfo.inquirer.net/2353116/maynilad-interested-in-baguio-sewage-rehab-says-magalong",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Sun, 06 Dec 2026 15:59:09 +0800"
+    "published": "Sun, 06 Dec 2026 22:32:28 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Filipino values that inspire better ways of building and living",
-   "url": "https://business.inquirer.net/624514/filipino-values-that-inspire-better-ways-of-building-and-living",
+   "title": "PBA chief summons NLEX's Enoch Valdez for punching Justine Baltazar",
+   "url": "https://sports.inquirer.net/710231/pba-chief-summons-nlexs-enoch-valdez-for-punching-justine-baltazar",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Sun, 06 Dec 2026 15:55:39 +0800"
+    "published": "Sun, 06 Dec 2026 22:21:51 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Where in the Philippines would you rather live?",
-   "url": "https://business.inquirer.net/624512/where-in-the-philippines-would-you-rather-live",
+   "title": "FEU ends UAAP Finals drought with dramatic win over NU",
+   "url": "https://sports.inquirer.net/710233/feu-ends-uaap-finals-drought-with-dramatic-win-over-nu",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Sun, 06 Dec 2026 15:52:46 +0800"
+    "published": "Sun, 06 Dec 2026 22:11:15 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "The power of Filipino identity",
-   "url": "https://business.inquirer.net/624761/the-power-of-filipino-identity",
+   "title": "Sugarcane pest infestation affects 1.1M in Visayas",
+   "url": "https://newsinfo.inquirer.net/2353098/sugarcane-pest-infestation-affects-1-1m-in-visayas",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Sun, 06 Dec 2026 15:49:38 +0800"
+    "published": "Sun, 06 Dec 2026 22:03:44 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Padilla maintains P50M bribery claim, limits apology to Lacson",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574974/padilla-maintains-p50m-bribery-claim-limits-apology-lacson",
+   "title": "Philippines ratifies Asean extradition treaty",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575073/philippines-ratifies-asean-extradition-treaty",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Sun, 6 Dec 2026 10:56:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Vatican gets 24,000 abuse complaints a year",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574944/vatican-gets-24000-abuse-complaints-year",
+   "title": "‘Mayors face suspension over red tape in permits’",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575074/mayors-face-suspension-over-red-tape-permits",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Marcos Jr. leads annual Palace gift-giving",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574945/marcos-jr-leads-annual-palace-gift-giving",
+   "title": "DBM: P30K CNA incentive not guaranteed for government workers",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575075/dbm-p30k-cna-incentive-not-guaranteed-government-workers",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "NBI eyes global fugitive tracking mechanism",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574946/nbi-eyes-global-fugitive-tracking-mechanism",
+   "title": "Tulfo pushes for 20 percent student discount on load, internet",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575077/tulfo-pushes-20-percent-student-discount-load-internet",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "China blasts water cannon at PCG vessel off Ilocos Norte",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574947/china-blasts-water-cannon-pcg-vessel-ilocos-norte",
+   "title": "ICC prosecutor to address allegations of witness mishandling",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575083/icc-prosecutor-address-allegations-witness-mishandling",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Sara ‘strengthened’ impeach case, prosecutors claim",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim",
+   "title": "Win hopes SC rules on vote issue before verdict",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575087/win-hopes-sc-rules-vote-issue-verdict",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Next ICC witness to testify on patterns of violence",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574949/next-icc-witness-testify-patterns-violence",
+   "title": "President Marcos attends retired chief justice’s birthday",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575090/president-marcos-attends-retired-chief-justices-birthday",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Robin draws flak over P50 million bribery claim",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574950/robin-draws-flak-over-p50-million-bribery-claim",
+   "title": "‘Senate panel rejects Jinggoy budget insertions’",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575094/senate-panel-rejects-jinggoy-budget-insertions",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Ping welcomes Sara testimony: We learned a lot",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574951/ping-welcomes-sara-testimony-we-learned-lot",
+   "title": "Ateneo class of 1986 marks 40th anniversary with P14 million donation",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575096/ateneo-class-1986-marks-40th-anniversary-p14-million-donation",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "DOTr eyes shift to cashless fare system in 2027",
-   "url": "https://www.philstar.com/headlines/2026/12/06/2574952/dotr-eyes-shift-cashless-fare-system-2027",
+   "title": "Padilla won’t retract bribery claim",
+   "url": "https://www.philstar.com/headlines/2026/12/07/2575099/padilla-wont-retract-bribery-claim",
    "source": "Philstar",
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Sun, 6 Dec 2026 00:00:00 +0800"
+    "published": "Mon, 7 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Dong Abay: ‘The only goal is to make music timeless’",
-   "url": "https://www.rappler.com/people/artists/dong-abay-tribute-only-goal-make-music-timeless/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 1,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 16:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "In new book, love is more than romance for indigenous young women",
-   "url": "https://www.rappler.com/people/human-interest/book-love-romance-mindanao-indigenous-women/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 2,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 15:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "[Tambay] Mga memory loss sa Davao",
-   "url": "https://www.rappler.com/people/tambay-sara-duterte-impeachment-trial-memory-loss-davao/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 3,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 14:54:15 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "[Tech Thoughts] Stronger labor rights needed as AI upends work",
-   "url": "https://www.rappler.com/technology/tech-thoughts-stronger-labor-rights-needed-ai-upends-work/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 4,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 14:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Michael Caine ‘blew the bloody doors off’: Charming, complex, and very colorful",
-   "url": "https://www.rappler.com/people/obituary/michael-caine-profile/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 5,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 13:30:00 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
-   "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 6,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 13:17:20 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Chel Diokno is grieving loss of his brother while interrogating VP Sara",
-   "url": "https://www.rappler.com/newsbreak/inside-track/chel-diokno-grieving-death-brother-cross-examining-sara-duterte/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 7,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 13:13:44 +0800"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
@@ -1358,51 +1267,128 @@
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
-   "rank": 8,
+   "rank": 1,
    "extra": {
-    "published": "Sun, 06 Dec 2026 12:05:35 +0800"
+    "published": "Sun, 06 Dec 2026 21:35:10 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Inside Duterte’s detention in The Hague: ‘Secure, safe, humane’",
-   "url": "https://www.rappler.com/philippines/inside-rodrigo-duterte-detention-hague/",
+   "title": "Heroic comeback: Ududo rises to dominance as UP storms into UAAP finals",
+   "url": "https://www.rappler.com/sports/uaap/dikachi-ududo-dominance-up-fighting-maroons-finals/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 21:20:03 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "A Bicol musical turns Marian devotion into social action",
+   "url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 19:15:00 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "As DepEd catches up with laptop distribution, teachers also seek AI training",
+   "url": "https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 18:10:29 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+   "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 5,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 17:06:24 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "[OPINION] Why protect the ICC? Because humanity must win",
+   "url": "https://www.rappler.com/voices/thought-leaders/protect-international-criminal-court-humanity-must-win/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 6,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 17:00:00 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "[Vantage Point] What VP Sara’s own testimony confirms",
+   "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 7,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 16:58:04 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "US slams China Coast Guard water cannon attack off Ilocos Norte",
+   "url": "https://www.rappler.com/philippines/united-states-china-coast-guard-water-cannon-ilocos-norte/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 8,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 16:34:00 +0800"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Dong Abay: ‘The only goal is to make music timeless’",
+   "url": "https://www.rappler.com/people/artists/dong-abay-tribute-only-goal-make-music-timeless/",
    "source": "Rappler",
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Sun, 06 Dec 2026 12:00:45 +0800"
+    "published": "Sun, 06 Dec 2026 16:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "[Two Pronged] My ex wants to meet up for ‘old times’ sake.’ I’m not sure what that means.",
-   "url": "https://www.rappler.com/people/human-interest/two-pronged-ex-wants-meet-unsure-meaning/",
+   "title": "In new book, love is more than romance for indigenous young women",
+   "url": "https://www.rappler.com/people/human-interest/book-love-romance-mindanao-indigenous-women/",
    "source": "Rappler",
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Sun, 06 Dec 2026 11:00:00 +0800"
+    "published": "Sun, 06 Dec 2026 15:00:00 +0800"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "M4.8 - 237 km SSE of Sarangani, Philippines",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
-   "source": "USGS Earthquakes (PH area)",
-   "sourceId": "usgs-ph",
-   "category": "disaster",
-   "region": "PH",
-   "rank": 1,
-   "extra": {
-    "mag": 4.8,
-    "time": 1796475982298
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "USD/PHP 64.10",
@@ -1415,7 +1401,46 @@
    "extra": {
     "rate": 64.098955
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "sourceId": "verge",
+   "category": "tech",
+   "region": "INTL",
+   "rank": 1,
+   "extra": {
+    "published": "2026-12-06T11:21:15-05:00"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+   "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+   "source": "The Verge",
+   "sourceId": "verge",
+   "category": "tech",
+   "region": "INTL",
+   "rank": 2,
+   "extra": {
+    "published": "2026-12-06T03:42:23-05:00"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "There are too many yearly app recaps",
+   "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+   "source": "The Verge",
+   "sourceId": "verge",
+   "category": "tech",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "published": "2026-12-04T14:13:43-05:00"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -1424,11 +1449,11 @@
    "sourceId": "verge",
    "category": "tech",
    "region": "INTL",
-   "rank": 1,
+   "rank": 4,
    "extra": {
     "published": "2026-12-05T17:49:05-05:00"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Yo, one of the most pointless apps ever, is back",
@@ -1437,11 +1462,11 @@
    "sourceId": "verge",
    "category": "tech",
    "region": "INTL",
-   "rank": 2,
+   "rank": 5,
    "extra": {
     "published": "2026-12-05T15:55:57-05:00"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Fortnite launches its ‘next era’ with a new way to play",
@@ -1450,11 +1475,11 @@
    "sourceId": "verge",
    "category": "tech",
    "region": "INTL",
-   "rank": 3,
+   "rank": 6,
    "extra": {
     "published": "2026-12-05T15:33:04-05:00"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -1463,11 +1488,11 @@
    "sourceId": "verge",
    "category": "tech",
    "region": "INTL",
-   "rank": 4,
+   "rank": 7,
    "extra": {
     "published": "2026-12-05T14:52:40-05:00"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
@@ -1476,50 +1501,50 @@
    "sourceId": "verge",
    "category": "tech",
    "region": "INTL",
-   "rank": 5,
+   "rank": 8,
    "extra": {
     "published": "2026-12-04T13:00:32-05:00"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-   "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-   "source": "The Verge",
-   "sourceId": "verge",
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 6,
+   "rank": 1,
    "extra": {
-    "published": "2026-12-05T10:49:38-05:00"
+    "published": "Sun, 06 Dec 2026 17:05:00 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge",
-   "sourceId": "verge",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 7,
+   "rank": 2,
    "extra": {
-    "published": "2026-12-05T09:09:12-05:00"
+    "published": "Sun, 06 Dec 2026 16:32:36 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Solitaire is having a moment",
-   "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-   "source": "The Verge",
-   "sourceId": "verge",
+   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+   "source": "TechCrunch",
+   "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 8,
+   "rank": 3,
    "extra": {
-    "published": "2026-12-04T12:23:10-05:00"
+    "published": "Sun, 06 Dec 2026 16:00:00 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -1528,11 +1553,11 @@
    "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 1,
+   "rank": 4,
    "extra": {
     "published": "Sat, 05 Dec 2026 20:22:40 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -1541,11 +1566,11 @@
    "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 2,
+   "rank": 5,
    "extra": {
     "published": "Sat, 05 Dec 2026 18:51:03 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
@@ -1554,11 +1579,11 @@
    "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 3,
+   "rank": 6,
    "extra": {
     "published": "Sat, 05 Dec 2026 17:00:00 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Jensen Huang does not recall",
@@ -1567,11 +1592,11 @@
    "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 4,
+   "rank": 7,
    "extra": {
     "published": "Sat, 05 Dec 2026 16:45:11 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
@@ -1580,50 +1605,24 @@
    "sourceId": "techcrunch",
    "category": "tech",
    "region": "INTL",
-   "rank": 5,
+   "rank": 8,
    "extra": {
     "published": "Sat, 05 Dec 2026 16:15:00 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-   "source": "TechCrunch",
-   "sourceId": "techcrunch",
+   "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "source": "Ars Technica",
+   "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 6,
+   "rank": 1,
    "extra": {
-    "published": "Sat, 05 Dec 2026 15:18:36 +0000"
+    "published": "Sun, 06 Dec 2026 12:15:42 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch",
-   "sourceId": "techcrunch",
-   "category": "tech",
-   "region": "INTL",
-   "rank": 7,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 01:29:08 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch",
-   "sourceId": "techcrunch",
-   "category": "tech",
-   "region": "INTL",
-   "rank": 8,
-   "extra": {
-    "published": "Sat, 05 Dec 2026 00:14:47 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -1632,11 +1631,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 1,
+   "rank": 2,
    "extra": {
     "published": "Sat, 05 Dec 2026 20:24:32 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -1645,11 +1644,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 2,
+   "rank": 3,
    "extra": {
     "published": "Sat, 05 Dec 2026 12:00:40 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -1658,11 +1657,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 3,
+   "rank": 4,
    "extra": {
     "published": "Fri, 04 Dec 2026 22:52:03 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
@@ -1671,11 +1670,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 4,
+   "rank": 5,
    "extra": {
     "published": "Fri, 04 Dec 2026 22:14:15 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
@@ -1684,11 +1683,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 5,
+   "rank": 6,
    "extra": {
     "published": "Fri, 04 Dec 2026 21:12:07 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -1697,11 +1696,11 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 6,
+   "rank": 7,
    "extra": {
     "published": "Fri, 04 Dec 2026 20:37:49 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
@@ -1710,24 +1709,63 @@
    "sourceId": "ars",
    "category": "tech",
    "region": "INTL",
-   "rank": 7,
+   "rank": 8,
    "extra": {
     "published": "Fri, 04 Dec 2026 20:09:20 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
-   "title": "Ars Live: How to make sure AI benefits society",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "source": "Ars Technica",
-   "sourceId": "ars",
-   "category": "tech",
+   "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
+   "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
+   "source": "Variety",
+   "sourceId": "variety",
+   "category": "entertainment",
    "region": "INTL",
-   "rank": 8,
+   "rank": 1,
    "extra": {
-    "published": "Fri, 04 Dec 2026 19:48:39 +0000"
+    "published": "Sun, 06 Dec 2026 17:20:00 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
+   "url": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
+   "source": "Variety",
+   "sourceId": "variety",
+   "category": "entertainment",
+   "region": "INTL",
+   "rank": 2,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 17:17:00 +0000"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
+   "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
+   "source": "Variety",
+   "sourceId": "variety",
+   "category": "entertainment",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 16:21:07 +0000"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
+  },
+  {
+   "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
+   "url": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/",
+   "source": "Variety",
+   "sourceId": "variety",
+   "category": "entertainment",
+   "region": "INTL",
+   "rank": 4,
+   "extra": {
+    "published": "Sun, 06 Dec 2026 14:00:00 +0000"
+   },
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
@@ -1736,11 +1774,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 1,
+   "rank": 5,
    "extra": {
     "published": "Sun, 06 Dec 2026 08:24:02 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
@@ -1749,11 +1787,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 2,
+   "rank": 6,
    "extra": {
     "published": "Sun, 06 Dec 2026 06:00:13 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
@@ -1762,11 +1800,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 3,
+   "rank": 7,
    "extra": {
     "published": "Sun, 06 Dec 2026 05:44:14 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   },
   {
    "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
@@ -1775,63 +1813,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 4,
+   "rank": 8,
    "extra": {
     "published": "Sun, 06 Dec 2026 05:14:14 +0000"
    },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
-   "url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
-   "source": "Variety",
-   "sourceId": "variety",
-   "category": "entertainment",
-   "region": "INTL",
-   "rank": 5,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 04:55:35 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
-   "url": "https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/",
-   "source": "Variety",
-   "sourceId": "variety",
-   "category": "entertainment",
-   "region": "INTL",
-   "rank": 6,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 02:50:26 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Katseye Accepts Variety’s Hitmakers Group of the Year Award: ‘We Hope People See Themselves in Us’",
-   "url": "https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/",
-   "source": "Variety",
-   "sourceId": "variety",
-   "category": "entertainment",
-   "region": "INTL",
-   "rank": 7,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 01:36:32 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
-  },
-  {
-   "title": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’",
-   "url": "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/",
-   "source": "Variety",
-   "sourceId": "variety",
-   "category": "entertainment",
-   "region": "INTL",
-   "rank": 8,
-   "extra": {
-    "published": "Sun, 06 Dec 2026 01:17:12 +0000"
-   },
-   "fetchedAt": "2026-12-06T08:30:03+00:00"
+   "fetchedAt": "2026-12-06T17:25:43+00:00"
   }
  ]
 }
