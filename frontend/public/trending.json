@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:07:25+00:00",
+ "generatedAt": "2026-12-25T09:18:48+00:00",
  "sources": [
   {
    "id": "gtrends-ph",
@@ -14,16 +14,16 @@
    "name": "Wikipedia (EN) most viewed",
    "category": "trending",
    "region": "INTL",
-   "status": "error: HTTPError",
-   "count": 0
+   "status": "ok",
+   "count": 15
   },
   {
    "id": "wiki-tl",
    "name": "Wikipedia (TL) most viewed",
    "category": "trending",
    "region": "PH",
-   "status": "error: HTTPError",
-   "count": 0
+   "status": "ok",
+   "count": 10
   },
   {
    "id": "reddit-ph",
@@ -156,21 +156,21 @@
  ],
  "items": [
   {
-   "title": "tito sotto iii",
-   "url": "https://www.google.com/search?q=tito+sotto+iii",
+   "title": "japan",
+   "url": "https://www.google.com/search?q=japan",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "traffic": "500+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "donald trump",
-   "url": "https://www.google.com/search?q=donald+trump",
+   "title": "starbucks",
+   "url": "https://www.google.com/search?q=starbucks",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -179,24 +179,24 @@
    "extra": {
     "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "nike",
-   "url": "https://www.google.com/search?q=nike",
+   "title": "air new zealand",
+   "url": "https://www.google.com/search?q=air+new+zealand",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "traffic": "100+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "terence crawford",
-   "url": "https://www.google.com/search?q=terence+crawford",
+   "title": "cédric doumbe jake paul",
+   "url": "https://www.google.com/search?q=c%C3%A9dric+doumbe+jake+paul",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -205,37 +205,37 @@
    "extra": {
     "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "2",
-   "url": "https://www.google.com/search?q=2",
+   "title": "nothing phone 4c",
+   "url": "https://www.google.com/search?q=nothing+phone+4c",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "traffic": "100+"
+    "traffic": "500+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "philhealth psa data sharing pact",
-   "url": "https://www.google.com/search?q=philhealth+psa+data+sharing+pact",
+   "title": "greatest showdown",
+   "url": "https://www.google.com/search?q=greatest+showdown",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "traffic": "200+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "bongbong marcos",
-   "url": "https://www.google.com/search?q=bongbong+marcos",
+   "title": "goyang sono vs mobis phoebus",
+   "url": "https://www.google.com/search?q=goyang+sono+vs+mobis+phoebus",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -244,59 +244,384 @@
    "extra": {
     "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "cedric doumbe",
-   "url": "https://www.google.com/search?q=cedric+doumbe",
+   "title": "christmas 2026 song",
+   "url": "https://www.google.com/search?q=christmas+2026+song",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "traffic": "2000+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "demar derozan",
-   "url": "https://www.google.com/search?q=demar+derozan",
+   "title": "kbl",
+   "url": "https://www.google.com/search?q=kbl",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "traffic": "200+"
+    "traffic": "500+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "10",
-   "url": "https://www.google.com/search?q=10",
+   "title": "lakers vs 76ers",
+   "url": "https://www.google.com/search?q=lakers+vs+76ers",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "traffic": "100+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "title": "Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 1,
+   "extra": {
+    "views": 892220
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": ".xxx",
+   "url": "https://en.wikipedia.org/wiki/.xxx",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 2,
+   "extra": {
+    "views": 545218
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "King (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "views": 536651
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 4,
+   "extra": {
+    "views": 207045
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Clint Eastwood filmography",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 5,
+   "extra": {
+    "views": 188140
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Werwulf",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 6,
+   "extra": {
+    "views": 179375
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Deaths in 2026",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 7,
+   "extra": {
+    "views": 149494
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Sondra Locke",
+   "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 8,
+   "extra": {
+    "views": 144904
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Scott Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 9,
+   "extra": {
+    "views": 129984
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Cédric Doumbé",
+   "url": "https://en.wikipedia.org/wiki/Cédric_Doumbé",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 10,
+   "extra": {
+    "views": 111704
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Personal life of Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 11,
+   "extra": {
+    "views": 100368
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Elizabeth Debicki",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 12,
+   "extra": {
+    "views": 98230
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "International Space Station",
+   "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 13,
+   "extra": {
+    "views": 96676
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Macaulay Culkin",
+   "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 14,
+   "extra": {
+    "views": 95526
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Nick Cannon",
+   "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 15,
+   "extra": {
+    "views": 93515
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Unang Pahina",
+   "url": "https://tl.wikipedia.org/wiki/Unang_Pahina",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "views": 285
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Gampaning pangkasarian",
+   "url": "https://tl.wikipedia.org/wiki/Gampaning_pangkasarian",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "views": 267
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Simbang Gabi",
+   "url": "https://tl.wikipedia.org/wiki/Simbang_Gabi",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "views": 106
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Vicente Sotto III",
+   "url": "https://tl.wikipedia.org/wiki/Vicente_Sotto_III",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "views": 78
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Anjo Pertierra",
+   "url": "https://tl.wikipedia.org/wiki/Anjo_Pertierra",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 5,
+   "extra": {
+    "views": 76
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Pasko",
+   "url": "https://tl.wikipedia.org/wiki/Pasko",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 6,
+   "extra": {
+    "views": 63
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Noche Buena",
+   "url": "https://tl.wikipedia.org/wiki/Noche_Buena",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 7,
+   "extra": {
+    "views": 50
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Gattouz0",
+   "url": "https://tl.wikipedia.org/wiki/Gattouz0",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 8,
+   "extra": {
+    "views": 46
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Eat Bulaga!",
+   "url": "https://tl.wikipedia.org/wiki/Eat_Bulaga!",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 9,
+   "extra": {
+    "views": 43
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Iglesia ni Cristo",
+   "url": "https://tl.wikipedia.org/wiki/Iglesia_ni_Cristo",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 10,
+   "extra": {
+    "views": 41
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Thu, 24 Dec 2026 17:14:35 GMT"
+    "published": "Fri, 25 Dec 2026 09:02:53 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -309,10 +634,10 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 20:56:02 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
@@ -322,7 +647,7 @@
    "extra": {
     "published": "Fri, 25 Dec 2026 01:21:15 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -335,7 +660,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 15:31:12 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -348,7 +673,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 19:16:27 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Belgium's king uses Christmas message to call for end to political crisis",
@@ -361,7 +686,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 16:58:08 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -374,7 +699,20 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 20:54:43 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 8,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 00:22:28 GMT"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -383,11 +721,11 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 8,
+   "rank": 9,
    "extra": {
     "published": "Thu, 24 Dec 2026 16:40:54 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -396,414 +734,440 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 9,
+   "rank": 10,
    "extra": {
     "published": "Thu, 24 Dec 2026 14:22:48 GMT"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 10,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 23:45:25 GMT"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Fri, 25 Dec 2026 01:19:07 +0000"
+    "published": "Fri, 25 Dec 2026 08:49:21 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 2,
    "extra": {
-    "published": "Fri, 25 Dec 2026 01:15:21 +0000"
+    "published": "Fri, 25 Dec 2026 08:46:24 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "A Christmas message from the International Space Station",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 3,
    "extra": {
-    "published": "Fri, 25 Dec 2026 00:36:09 +0000"
+    "published": "Fri, 25 Dec 2026 08:15:01 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+   "title": "Christmas is becoming a luxury for too many Africans",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 4,
    "extra": {
-    "published": "Fri, 25 Dec 2026 00:21:25 +0000"
+    "published": "Fri, 25 Dec 2026 08:06:18 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 5,
    "extra": {
-    "published": "Fri, 25 Dec 2026 00:00:00 +0000"
+    "published": "Fri, 25 Dec 2026 07:47:58 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 6,
    "extra": {
-    "published": "Thu, 24 Dec 2026 23:37:00 +0000"
+    "published": "Fri, 25 Dec 2026 07:26:31 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+   "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+   "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 7,
    "extra": {
-    "published": "Thu, 24 Dec 2026 23:28:18 +0000"
+    "published": "Fri, 25 Dec 2026 07:11:28 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "What’s behind the $1 trillion US holiday shopping spree?",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 8,
    "extra": {
-    "published": "Thu, 24 Dec 2026 22:08:21 +0000"
+    "published": "Fri, 25 Dec 2026 06:55:02 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 9,
    "extra": {
-    "published": "Thu, 24 Dec 2026 21:29:16 +0000"
+    "published": "Fri, 25 Dec 2026 06:47:54 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 10,
    "extra": {
-    "published": "Thu, 24 Dec 2026 20:30:39 +0000"
+    "published": "Fri, 25 Dec 2026 06:40:04 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "VP Tito Sotto urges Filipinos to share blessings this Christmas",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013674/vp-tito-sotto-urges-filipinos-to-share-blessings-this-istmas/story/",
+   "title": "6-anyos na lalaki na dadalo sa Christmas party, hinostage ng isang lalaki sa Quezon City",
+   "url": "https://www.gmanetwork.com/news/balitambayan/balita/1013711/6-anyos-na-lalaki-na-dadalo-sa-istmas-party-hinostage-ng-isang-lalaki-sa-quezon-city/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:01:17 +0800"
+    "published": "Fri, 25 Dec 2026 17:08:41 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "BFP logs 46 fire incidents due to firecrackers ahead of New Year",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013673/bfp-logs-46-fire-incidents-due-to-firecrackers-ahead-of-new-year/story/",
+   "title": "6-year-old held hostage by suspect wanting a ride on Christmas Eve",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1013708/6-year-old-held-hostage-by-suspect-wanting-a-ride-on-istmas-eve/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Fri, 25 Dec 2026 08:41:27 +0800"
+    "published": "Fri, 25 Dec 2026 16:32:41 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-   "url": "https://www.gmanetwork.com/news/topstories/content/1013671/pope-leo-on-istmas-eve-appeals-for-unity-in-complicated-world/story/",
+   "title": "Estudyanteng matulungin kahit kapos sa buhay, niregaluhan ng kaniyang guro, mga kaklase at netizens",
+   "url": "https://www.gmanetwork.com/news/balitambayan/talakayan/1013706/estudyanteng-matulungin-kahit-kapos-sa-buhay-niregaluhan-ng-kaniyang-guro-mga-kaklase-at-netizen/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Fri, 25 Dec 2026 06:20:28 +0800"
+    "published": "Fri, 25 Dec 2026 16:03:15 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "P500M Ultra Lotto 6/58 jackpot up for grabs on Christmas Day --PCSO",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013670/p500m-ultra-lotto-6-58-jackpot-up-for-grabs-on-istmas-day-pcso/story/",
+   "title": "Sara Duterte takes swipe at Tito Sotto for accepting VP post",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013705/sara-duterte-takes-swipe-at-tito-sotto-for-accepting-vp-post/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Fri, 25 Dec 2026 05:32:23 +0800"
+    "published": "Fri, 25 Dec 2026 15:59:56 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Walang Gutom Kitchen in Pasay closed on Christmas Day --DSWD",
-   "url": "https://www.gmanetwork.com/news/topstories/metro/1013667/walang-gutom-kitchen-in-pasay-closed-on-istmas-day-dswd/story/",
+   "title": "Sara Duterte: No plans on mending ties with Bongbong Marcos",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013694/sara-duterte-no-plans-on-mending-ties-with-bongbong-marcos/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Fri, 25 Dec 2026 04:15:28 +0800"
+    "published": "Fri, 25 Dec 2026 13:43:46 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
-   "url": "https://www.gmanetwork.com/news/topstories/world/1013666/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/story/",
+   "title": "DOH logs 500 road crash injury cases since Dec. 21; most involve motorcycles",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013692/doh-logs-500-road-crash-injury-cases-since-dec-21-most-involve-motorcycles/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Fri, 25 Dec 2026 03:55:45 +0800"
+    "published": "Fri, 25 Dec 2026 13:21:36 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Floods kill 115 in Congo's capital this week --health ministry report",
-   "url": "https://www.gmanetwork.com/news/topstories/world/1013665/floods-kill-115-in-congo-s-capital-this-week-health-ministry-report/story/",
+   "title": "Tito Sotto on 2028 elections: 'I'm not thinking about that'",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013690/tito-sotto-on-2028-elections-i-m-not-thinking-about-that/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Fri, 25 Dec 2026 03:22:45 +0800"
+    "published": "Fri, 25 Dec 2026 13:06:01 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-   "url": "https://www.gmanetwork.com/news/topstories/world/1013664/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs/story/",
+   "title": "DOTr probes surge pricing of ride-hailing services amid holiday season",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Fri, 25 Dec 2026 02:46:02 +0800"
+    "published": "Fri, 25 Dec 2026 12:45:15 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "ICC says Duterte trial will not be affected by US sanctions amid banking uncertainty",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013661/icc-says-duterte-trial-will-not-be-affected-by-us-sanctions-amid-banking-uncertainty/story/",
+   "title": "PHIVOLCS: 218 volcanic earthquakes logged in Kanlaon",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1013685/phivolcs-218-volcanic-earthquakes-logged-in-kanlaon/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Fri, 25 Dec 2026 00:17:21 +0800"
+    "published": "Fri, 25 Dec 2026 12:13:42 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Lacson claims Suansing had 'last-minute' efforts to amend bicam report",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1013660/lacson-claims-suansing-had-last-minute-efforts-to-amend-bicam-report/story/",
+   "title": "Free MRT-3, LRT-1, LRT-2 rides for all passengers on Christmas Day 2026 --DOTr",
+   "url": "https://www.gmanetwork.com/news/topstories/metro/1013682/free-mrt-3-lrt-1-lrt-2-rides-for-all-passengers-on-istmas-day-2026-dotr/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Thu, 24 Dec 2026 23:18:09 +0800"
+    "published": "Fri, 25 Dec 2026 11:45:09 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Romblon sea turtle deaths rise to 263, mostly green turtles",
-   "url": "https://newsinfo.inquirer.net/2363261/romblon-sea-turtle-deaths-rise-to-263-mostly-green-turtles",
+   "title": "Fire damages 2 houses in Baguio on Christmas Day",
+   "url": "https://newsinfo.inquirer.net/2363400/fire-damages-2-houses-in-baguio-on-christmas-day",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:48:27 +0800"
+    "published": "Fri, 25 Dec 2026 17:13:17 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Fair weather for Christmas in Visayas with rains, thunderstorms",
-   "url": "https://cebudailynews.inquirer.net/797077/fair-weather-for-christmas-in-visayas-with-rains-thunderstorms",
+   "title": "Sara Duterte on VP Sotto: I would decline post 'out of delicadeza'",
+   "url": "https://cebudailynews.inquirer.net/797208/sara-duterte-on-vp-sotto-i-would-decline-post-out-of-delicadeza",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:41:48 +0800"
+    "published": "Fri, 25 Dec 2026 17:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-   "url": "https://globalnation.inquirer.net/353759/astronauts-take-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+   "title": "Sharon Cuneta spends Christmas Eve with 'daddy' VP Tito Sotto and family",
+   "url": "https://entertainment.inquirer.net/695566/sharon-cuneta-spends-christmas-eve-with-daddy-vp-tito-sotto-and-family",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:31:44 +0800"
+    "published": "Fri, 25 Dec 2026 16:42:41 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "China shares lab findings on MERS cases – WHO",
-   "url": "https://globalnation.inquirer.net/353753/china-shares-lab-findings-on-mers-cases-who",
+   "title": "Opon registers zero firecracker-related injuries as Christmas starts",
+   "url": "https://cebudailynews.inquirer.net/797213/the-lapu-lapu-city-police-office-lcpo-reported-zero-incidents-of-firecracker-related-injuries",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:19:18 +0800"
+    "published": "Fri, 25 Dec 2026 16:38:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Jake Paul, YouTuber-turned-boxer, KOed by Cedric Doumbe in 6th round",
-   "url": "https://cebudailynews.inquirer.net/797074/jake-paul-youtuber-turned-boxer-koed-by-cedric-doumbe-in-6th-round",
+   "title": "Daniela Stranner shares PBB reflections and lifestyle shift outside",
+   "url": "https://entertainment.inquirer.net/695553/daniela-stranner-shares-pbb-reflections-and-lifestyle-shift-outside",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:14:13 +0800"
+    "published": "Fri, 25 Dec 2026 16:32:03 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Venezuela twin quakes may have killed almost 35,000 – expert study",
-   "url": "https://globalnation.inquirer.net/353750/venezuela-twin-quakes-may-have-killed-almost-35000-expert-study",
+   "title": "El Niño over Sinulog: Moalboal not joining grand parade",
+   "url": "https://cebudailynews.inquirer.net/797211/the-municipality-of-moalboal-confirmed-it-will-not-participate-in-the-2027-sinulog-grand-parade",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:13:38 +0800"
+    "published": "Fri, 25 Dec 2026 16:18:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "DOLE: Christmas Day workers get double pay",
-   "url": "https://newsinfo.inquirer.net/2363252/dole-christmas-day-workers-get-double-pay",
+   "title": "NBA arrival seals Las Vegas as new sports capital",
+   "url": "https://sports.inquirer.net/712747/nba-arrival-seals-las-vegas-as-new-sports-capital",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Fri, 25 Dec 2026 09:07:42 +0800"
+    "published": "Fri, 25 Dec 2026 16:13:17 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
-   "url": "https://cebudailynews.inquirer.net/797065/astronauts-take-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+   "title": "Baby turtle releases in Batangas draws foreign tourists",
+   "url": "https://newsinfo.inquirer.net/2363390/baby-turtle-releases-in-batangas-draws-foreign-tourists",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Fri, 25 Dec 2026 08:37:34 +0800"
+    "published": "Fri, 25 Dec 2026 15:57:31 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Wretched weather in US prompts holiday travel chaos",
-   "url": "https://globalnation.inquirer.net/353746/wretched-weather-in-us-prompts-holiday-travel-chaos",
+   "title": "YouTuber Jake Paul gets knocked out by Cedric Doumbe",
+   "url": "https://sports.inquirer.net/712744/youtuber-jake-paul-gets-knocked-out-by-cedric-doumbe",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Fri, 25 Dec 2026 08:24:34 +0800"
+    "published": "Fri, 25 Dec 2026 15:52:54 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
-   "title": "Pope Leo hopes 'peace of Christmas' will spread around the world",
-   "url": "https://globalnation.inquirer.net/353743/pope-leo-hopes-peace-of-christmas-will-spread-around-the-world",
+   "title": "Serbia's presidential election overshadowed by deadly blast",
+   "url": "https://globalnation.inquirer.net/353801/serbias-presidential-election-overshadowed-by-deadly-blast",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Fri, 25 Dec 2026 08:18:47 +0800"
+    "published": "Fri, 25 Dec 2026 15:52:14 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Sara Duterte to continue court battle after Senate conviction",
+   "url": "https://www.philstar.com/headlines/2026/12/25/2579073/sara-duterte-continue-court-battle-after-senate-conviction",
+   "source": "Philstar",
+   "sourceId": "philstar",
+   "category": "news",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 16:00:00 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Sotto to fix problems at OVP, leave Duterte's liabilities to other agencies",
+   "url": "https://www.philstar.com/headlines/2026/12/25/2579064/sotto-fix-problems-ovp-leave-dutertes-liabilities-other-agencies",
+   "source": "Philstar",
+   "sourceId": "philstar",
+   "category": "news",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 11:29:00 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Advincula urges Pinoys to share with poor, says many reach Christmas exhausted",
+   "url": "https://www.philstar.com/headlines/2026/12/25/2579059/advincula-urges-pinoys-share-poor-says-many-reach-christmas-exhausted",
+   "source": "Philstar",
+   "sourceId": "philstar",
+   "category": "news",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 10:38:00 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Duterte taps Canadian lawyer as associate counsel",
@@ -812,11 +1176,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 1,
+   "rank": 4,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Pinoys prefer giving than receiving gifts – poll",
@@ -825,11 +1189,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 2,
+   "rank": 5,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "DOH to Pinoys: Be health-conscious during holidays",
@@ -838,11 +1202,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 3,
+   "rank": 6,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "5 Bulacan firecracker stores served notices of violations",
@@ -851,11 +1215,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 4,
+   "rank": 7,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Philippines reaffirms legal rights over Sabah",
@@ -864,11 +1228,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 5,
+   "rank": 8,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "DTI: No price hikes without clearance",
@@ -877,11 +1241,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 6,
+   "rank": 9,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Marcos: Extend kindness, generosity, hope to others",
@@ -890,50 +1254,128 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 7,
-   "extra": {
-    "published": "Fri, 25 Dec 2026 00:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Letters to Santa alive in digital age",
-   "url": "https://www.philstar.com/headlines/2026/12/25/2579051/letters-santa-alive-digital-age",
-   "source": "Philstar",
-   "sourceId": "philstar",
-   "category": "news",
-   "region": "PH",
-   "rank": 8,
-   "extra": {
-    "published": "Fri, 25 Dec 2026 00:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Sotto sworn in, wants to unite Marcos, Duterte",
-   "url": "https://www.philstar.com/headlines/2026/12/25/2579052/sotto-sworn-in-wants-unite-marcos-duterte",
-   "source": "Philstar",
-   "sourceId": "philstar",
-   "category": "news",
-   "region": "PH",
-   "rank": 9,
-   "extra": {
-    "published": "Fri, 25 Dec 2026 00:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Marcos Jr. suspends excise tax on LPG, kerosene",
-   "url": "https://www.philstar.com/headlines/2026/12/25/2579053/marcos-jr-suspends-excise-tax-lpg-kerosene",
-   "source": "Philstar",
-   "sourceId": "philstar",
-   "category": "news",
-   "region": "PH",
    "rank": 10,
    "extra": {
     "published": "Fri, 25 Dec 2026 00:00:00 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "In the language of home: Palanca Awards winners keep regional voices alive",
+   "url": "https://www.rappler.com/people/artists/palanca-awards-literature-winners-keep-regional-voices-languages-alive/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 17:00:00 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Sarah Geronimo, Matteo Guidicelli announce their first child on Christmas Eve",
+   "url": "https://www.rappler.com/people/actors/sarah-geronimo-matteo-guidicelli-first-baby/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 16:00:06 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Sotto positions himself as bridge between executive, legislative",
+   "url": "https://www.rappler.com/philippines/vice-president-tito-sotto-liaison-palace-congress/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 14:09:05 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+   "url": "https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 12:59:45 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Fides Cuyugan-Asensio: A new twinkling star in the heavens",
+   "url": "https://www.rappler.com/people/obituary/fides-cuyugan-asensio-tribute/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 5,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 11:44:45 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "A Negrense teacher turns family home into a training ground for athletes",
+   "url": "https://www.rappler.com/people/human-interest/negros-occidental-teacher-family-home-training-ground-athletes/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 6,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 11:35:42 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "FACT CHECK: Rodrigo Duterte did not announce election bid after Sara’s ouster",
+   "url": "https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-no-announcement-election-bid-after-sara-ouster/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 7,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 11:00:00 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "Japan takes brewing to the stars with ‘space beer​‌’",
+   "url": "https://www.rappler.com/science/earth-space/japan-takes-brewing-stars-space-beer/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 8,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 10:51:40 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "[Market Rider] The big question on San Miguel-led group’s Semirara bid",
+   "url": "https://www.rappler.com/business/market-rider-big-question-san-miguel-ramon-ang-group-semirara-coal-mine-bid/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 9,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 10:48:40 +0800"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
@@ -942,128 +1384,11 @@
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
-   "rank": 1,
+   "rank": 10,
    "extra": {
     "published": "Fri, 25 Dec 2026 09:44:28 +0800"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "WATCH: Tito Sotto takes oath as the Philippines’ 16th vice president",
-   "url": "https://www.rappler.com/philippines/tito-sotto-oath-vice-president/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 2,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 18:05:26 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Lawmakers oppose 2027 budget over late bicam report",
-   "url": "https://www.rappler.com/philippines/lawmakers-2027-bicam-report-opposition/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 3,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 17:39:46 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Marcos suspends LPG, kerosene excise taxes for third time in 2026",
-   "url": "https://www.rappler.com/business/lpg-kerosene-excise-tax-suspension-december-2026/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 4,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 15:50:04 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "[Puso at Diwa] Beyond the verdict: Did the markets even notice?",
-   "url": "https://www.rappler.com/voices/thought-leaders/puso-at-diwa-beyond-impeachment-verdict-did-ph-markets-even-notice/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 5,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 15:16:33 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "‘Unifier’ Sotto reaches out to Sara Duterte in bid to mend rift with Marcos",
-   "url": "https://www.rappler.com/philippines/tito-sotto-oath-vice-president-seeks-unity-marcos-duterte/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 6,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 14:12:12 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "[Pinoy Criminology] The 4 layers of guilt in fraternity hazing",
-   "url": "https://www.rappler.com/voices/thought-leaders/pinoy-criminology-layers-guilt-fraternity-hazing/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 7,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 13:57:00 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Sotto takes oath as vice president",
-   "url": "https://www.rappler.com/philippines/sotto-takes-oath-as-vice-president/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 8,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 11:19:31 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "FACT CHECK: Sara Duterte’s conviction has not been declared invalid",
-   "url": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-conviction-not-declared-invalid/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 9,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 11:00:00 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "12 scams lurking around your Christmas feed",
-   "url": "https://www.rappler.com/newsbreak/podcasts-videos/christmas-scams-online-2026/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 10,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 10:47:28 +0800"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "M5.3 - 76 km SSE of Pondaguitan, Philippines",
@@ -1077,7 +1402,7 @@
     "mag": 5.3,
     "time": 1798123032397
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "USD/PHP 64.11",
@@ -1090,7 +1415,7 @@
    "extra": {
     "rate": 64.113364
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -1103,7 +1428,7 @@
    "extra": {
     "published": "2026-12-24T11:13:17-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
@@ -1116,7 +1441,7 @@
    "extra": {
     "published": "2026-12-24T10:07:42-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -1129,7 +1454,7 @@
    "extra": {
     "published": "2026-12-24T08:08:03-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
@@ -1142,7 +1467,7 @@
    "extra": {
     "published": "2026-12-22T19:31:18-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
@@ -1155,7 +1480,7 @@
    "extra": {
     "published": "2026-12-24T07:34:55-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "The night sky is not your server farm",
@@ -1168,7 +1493,7 @@
    "extra": {
     "published": "2026-12-17T15:14:43-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
@@ -1181,7 +1506,7 @@
    "extra": {
     "published": "2026-12-24T06:37:36-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -1194,7 +1519,7 @@
    "extra": {
     "published": "2026-12-24T05:50:37-05:00"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1207,7 +1532,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 22:32:42 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
@@ -1220,7 +1545,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 16:38:02 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Why tech made us feel insane this year",
@@ -1233,7 +1558,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 16:01:28 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -1246,7 +1571,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 15:40:17 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -1259,7 +1584,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 15:00:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
@@ -1272,7 +1597,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 13:45:26 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -1285,7 +1610,7 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 22:19:38 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Tesla delivers its first Cybercab to a private customer",
@@ -1298,7 +1623,7 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 19:27:01 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -1311,7 +1636,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 18:44:38 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -1324,7 +1649,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 15:00:23 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -1337,7 +1662,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 13:00:41 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -1350,7 +1675,7 @@
    "extra": {
     "published": "Thu, 24 Dec 2026 12:00:10 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "In Memoriam: Our top 12 Clint Eastwood films",
@@ -1363,7 +1688,7 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 23:10:59 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -1376,7 +1701,7 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 21:00:50 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "One of the most intricate planetary missions ever stung by its own complexity",
@@ -1389,7 +1714,7 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 19:00:10 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -1402,7 +1727,20 @@
    "extra": {
     "published": "Wed, 23 Dec 2026 18:30:32 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
+  },
+  {
+   "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+   "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+   "source": "Variety",
+   "sourceId": "variety",
+   "category": "entertainment",
+   "region": "INTL",
+   "rank": 1,
+   "extra": {
+    "published": "Fri, 25 Dec 2026 09:00:00 +0000"
+   },
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
@@ -1411,11 +1749,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 1,
+   "rank": 2,
    "extra": {
     "published": "Thu, 24 Dec 2026 23:00:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
@@ -1424,11 +1762,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 2,
+   "rank": 3,
    "extra": {
     "published": "Thu, 24 Dec 2026 23:00:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
@@ -1437,11 +1775,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 3,
+   "rank": 4,
    "extra": {
     "published": "Thu, 24 Dec 2026 20:15:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
@@ -1450,11 +1788,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 4,
+   "rank": 5,
    "extra": {
     "published": "Thu, 24 Dec 2026 19:30:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
@@ -1463,11 +1801,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 5,
+   "rank": 6,
    "extra": {
     "published": "Thu, 24 Dec 2026 18:00:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
@@ -1476,11 +1814,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 6,
+   "rank": 7,
    "extra": {
     "published": "Thu, 24 Dec 2026 18:00:00 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   },
   {
    "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
@@ -1489,24 +1827,11 @@
    "sourceId": "variety",
    "category": "entertainment",
    "region": "INTL",
-   "rank": 7,
+   "rank": 8,
    "extra": {
     "published": "Thu, 24 Dec 2026 16:33:50 +0000"
    },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
-  },
-  {
-   "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
-   "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
-   "source": "Variety",
-   "sourceId": "variety",
-   "category": "entertainment",
-   "region": "INTL",
-   "rank": 8,
-   "extra": {
-    "published": "Thu, 24 Dec 2026 16:19:54 +0000"
-   },
-   "fetchedAt": "2026-12-25T02:07:25+00:00"
+   "fetchedAt": "2026-12-25T09:18:48+00:00"
   }
  ]
 }
