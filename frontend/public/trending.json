@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:52:07+00:00",
+ "generatedAt": "2027-01-02T07:27:23+00:00",
  "sources": [
   {
    "id": "gtrends-ph",
@@ -14,16 +14,16 @@
    "name": "Wikipedia (EN) most viewed",
    "category": "trending",
    "region": "INTL",
-   "status": "error: HTTPError",
-   "count": 0
+   "status": "ok",
+   "count": 15
   },
   {
    "id": "wiki-tl",
    "name": "Wikipedia (TL) most viewed",
    "category": "trending",
    "region": "PH",
-   "status": "error: HTTPError",
-   "count": 0
+   "status": "ok",
+   "count": 10
   },
   {
    "id": "reddit-ph",
@@ -156,21 +156,21 @@
  ],
  "items": [
   {
-   "title": "pistons vs magic",
-   "url": "https://www.google.com/search?q=pistons+vs+magic",
+   "title": "fuel price forecast january 5",
+   "url": "https://www.google.com/search?q=fuel+price+forecast+january+5",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "traffic": "500+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "bucks vs 76ers",
-   "url": "https://www.google.com/search?q=bucks+vs+76ers",
+   "title": "south china sea",
+   "url": "https://www.google.com/search?q=south+china+sea",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -179,76 +179,76 @@
    "extra": {
     "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "deandre ayton",
-   "url": "https://www.google.com/search?q=deandre+ayton",
+   "title": "mark alcala",
+   "url": "https://www.google.com/search?q=mark+alcala",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "traffic": "100+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "victor wembanyama",
-   "url": "https://www.google.com/search?q=victor+wembanyama",
+   "title": "yvette prieto",
+   "url": "https://www.google.com/search?q=yvette+prieto",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "traffic": "200+"
+    "traffic": "500+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "raptors vs clippers",
-   "url": "https://www.google.com/search?q=raptors+vs+clippers",
+   "title": "missile",
+   "url": "https://www.google.com/search?q=missile",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "traffic": "500+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "tre johnson",
-   "url": "https://www.google.com/search?q=tre+johnson",
+   "title": "emirates",
+   "url": "https://www.google.com/search?q=emirates",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "traffic": "1000+"
+    "traffic": "500+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "devin vassell",
-   "url": "https://www.google.com/search?q=devin+vassell",
+   "title": "in a world full of zombies i'm the only one who doesn't get attacked",
+   "url": "https://www.google.com/search?q=in+a+world+full+of+zombies+i%27m+the+only+one+who+doesn%27t+get+attacked",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "traffic": "100+"
+    "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "iran",
-   "url": "https://www.google.com/search?q=iran",
+   "title": "derrick white",
+   "url": "https://www.google.com/search?q=derrick+white",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -257,24 +257,24 @@
    "extra": {
     "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "viral videos video",
-   "url": "https://www.google.com/search?q=viral+videos+video",
+   "title": "travel",
+   "url": "https://www.google.com/search?q=travel",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "traffic": "200+"
+    "traffic": "100+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "carter bryant",
-   "url": "https://www.google.com/search?q=carter+bryant",
+   "title": "mo bamba",
+   "url": "https://www.google.com/search?q=mo+bamba",
    "source": "Google Trends PH",
    "sourceId": "gtrends-ph",
    "category": "trending",
@@ -283,33 +283,371 @@
    "extra": {
     "traffic": "200+"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "title": ".xxx",
+   "url": "https://en.wikipedia.org/wiki/.xxx",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 1,
+   "extra": {
+    "views": 292179
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "New Year's Day",
+   "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 2,
+   "extra": {
+    "views": 248016
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Mary Bell",
+   "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "views": 239758
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "King (2026 film)",
+   "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 4,
+   "extra": {
+    "views": 196178
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Werwulf",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 5,
+   "extra": {
+    "views": 183810
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Journey (band)",
+   "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 6,
+   "extra": {
+    "views": 147476
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Harry Potter (TV series)",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 7,
+   "extra": {
+    "views": 145876
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Irandu Vaanam",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 8,
+   "extra": {
+    "views": 141203
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Steve Perry",
+   "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 9,
+   "extra": {
+    "views": 140570
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Andy Cohen",
+   "url": "https://en.wikipedia.org/wiki/Andy_Cohen",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 10,
+   "extra": {
+    "views": 139180
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Bear Bachmeier",
+   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 11,
+   "extra": {
+    "views": 128113
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Arnel Pineda",
+   "url": "https://en.wikipedia.org/wiki/Arnel_Pineda",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 12,
+   "extra": {
+    "views": 127587
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Anderson Cooper",
+   "url": "https://en.wikipedia.org/wiki/Anderson_Cooper",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 13,
+   "extra": {
+    "views": 125726
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Auld Lang Syne",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 14,
+   "extra": {
+    "views": 113003
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Chaka Khan",
+   "url": "https://en.wikipedia.org/wiki/Chaka_Khan",
+   "source": "Wikipedia (EN) most viewed",
+   "sourceId": "wiki-en",
+   "category": "trending",
+   "region": "INTL",
+   "rank": 15,
+   "extra": {
+    "views": 104769
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Unang Pahina",
+   "url": "https://tl.wikipedia.org/wiki/Unang_Pahina",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "views": 765
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Talaan ng mga paputok sa Pilipinas",
+   "url": "https://tl.wikipedia.org/wiki/Talaan_ng_mga_paputok_sa_Pilipinas",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "views": 168
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Aljo Bendijo",
+   "url": "https://tl.wikipedia.org/wiki/Aljo_Bendijo",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "views": 123
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Whistle bomb",
+   "url": "https://tl.wikipedia.org/wiki/Whistle_bomb",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "views": 94
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Long Mejia",
+   "url": "https://tl.wikipedia.org/wiki/Long_Mejia",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 5,
+   "extra": {
+    "views": 76
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Pla-pla (paputok)",
+   "url": "https://tl.wikipedia.org/wiki/Pla-pla_(paputok)",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 6,
+   "extra": {
+    "views": 53
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Eat Bulaga!",
+   "url": "https://tl.wikipedia.org/wiki/Eat_Bulaga!",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 7,
+   "extra": {
+    "views": 52
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Danica Sotto",
+   "url": "https://tl.wikipedia.org/wiki/Danica_Sotto",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 8,
+   "extra": {
+    "views": 51
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Pagpag",
+   "url": "https://tl.wikipedia.org/wiki/Pagpag",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 9,
+   "extra": {
+    "views": 51
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "José Rizal",
+   "url": "https://tl.wikipedia.org/wiki/José_Rizal",
+   "source": "Wikipedia (TL) most viewed",
+   "sourceId": "wiki-tl",
+   "category": "trending",
+   "region": "PH",
+   "rank": 10,
+   "extra": {
+    "views": 51
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Fri, 01 Jan 2027 17:37:50 GMT"
+    "published": "Sat, 02 Jan 2027 07:20:17 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Inside Havana shipyard targeted by US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 2,
    "extra": {
-    "published": "Fri, 01 Jan 2027 17:12:38 GMT"
+    "published": "Sat, 02 Jan 2027 03:28:53 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 3,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 06:53:12 GMT"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -318,11 +656,11 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 3,
+   "rank": 4,
    "extra": {
     "published": "Fri, 01 Jan 2027 18:18:02 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -331,11 +669,11 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 4,
+   "rank": 5,
    "extra": {
     "published": "Fri, 01 Jan 2027 22:20:53 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -344,50 +682,50 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 5,
+   "rank": 6,
    "extra": {
     "published": "Fri, 01 Jan 2027 15:21:46 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 6,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 23:42:46 GMT"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 7,
    "extra": {
-    "published": "Fri, 01 Jan 2027 11:47:07 GMT"
+    "published": "Fri, 01 Jan 2027 17:37:50 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Truck explosion in New York City injures eight people",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
    "rank": 8,
    "extra": {
-    "published": "Fri, 01 Jan 2027 20:38:39 GMT"
+    "published": "Sat, 02 Jan 2027 02:33:52 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "sourceId": "bbc",
+   "category": "news",
+   "region": "INTL",
+   "rank": 9,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 01:47:25 GMT"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -396,154 +734,193 @@
    "sourceId": "bbc",
    "category": "news",
    "region": "INTL",
-   "rank": 9,
+   "rank": 10,
    "extra": {
     "published": "Fri, 01 Jan 2027 19:52:32 GMT"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "sourceId": "bbc",
-   "category": "news",
-   "region": "INTL",
-   "rank": 10,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 04:10:27 GMT"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Explosions reported in Tel Aviv and Jerusalem",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 1,
    "extra": {
-    "published": "Sat, 02 Jan 2027 00:24:43 +0000"
+    "published": "Sat, 02 Jan 2027 07:00:06 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "title": "Trump wants all of Latin America to do as he says",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 2,
    "extra": {
-    "published": "Sat, 02 Jan 2027 00:00:00 +0000"
+    "published": "Sat, 02 Jan 2027 06:55:13 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Trump says US and Israel have resumed strikes on Iran",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 3,
    "extra": {
-    "published": "Fri, 01 Jan 2027 23:42:40 +0000"
+    "published": "Sat, 02 Jan 2027 06:01:19 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 4,
    "extra": {
-    "published": "Fri, 01 Jan 2027 23:37:25 +0000"
+    "published": "Sat, 02 Jan 2027 05:59:33 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "title": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 5,
    "extra": {
-    "published": "Fri, 01 Jan 2027 23:32:57 +0000"
+    "published": "Sat, 02 Jan 2027 05:47:36 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
-   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 6,
    "extra": {
-    "published": "Fri, 01 Jan 2027 23:14:56 +0000"
+    "published": "Sat, 02 Jan 2027 05:37:43 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "UK migrant crossings fall to lowest level in six years in 2026",
-   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 7,
    "extra": {
-    "published": "Fri, 01 Jan 2027 22:52:42 +0000"
+    "published": "Sat, 02 Jan 2027 04:35:53 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Did Iran supply Cuba with drones? What we know about US claims",
-   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 8,
    "extra": {
-    "published": "Fri, 01 Jan 2027 22:32:50 +0000"
+    "published": "Sat, 02 Jan 2027 04:03:12 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Several injured after truck explodes in New York",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 9,
    "extra": {
-    "published": "Fri, 01 Jan 2027 21:49:52 +0000"
+    "published": "Sat, 02 Jan 2027 03:52:07 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "New year storm hits California",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
    "source": "Al Jazeera",
    "sourceId": "aljazeera",
    "category": "news",
    "region": "INTL",
    "rank": 10,
    "extra": {
-    "published": "Fri, 01 Jan 2027 21:46:06 +0000"
+    "published": "Sat, 02 Jan 2027 02:47:19 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "No disruption to PH oil supplies after US-Israel strike on Iran -- PLLO's Salceda",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1014365/no-disruption-to-ph-oil-supplies-after-us-israel-strike-on-iran-pllo-s-salceda/story/",
+   "source": "GMA News",
+   "sourceId": "gma",
+   "category": "news",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 13:13:14 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Saudi Arabia says it intercepted missiles launched from Iran, reserves right to respond",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1014358/saudi-arabia-says-it-intercepts-missiles-launched-from-iran-reserves-right-to-respond/story/",
+   "source": "GMA News",
+   "sourceId": "gma",
+   "category": "news",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 12:23:05 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Comelec: Sara Duterte can file COC for 2028, but conviction stands",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1014356/comelec-sara-duterte-can-file-coc-for-2028-but-conviction-stands/story/",
+   "source": "GMA News",
+   "sourceId": "gma",
+   "category": "news",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 11:13:23 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1014352/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot/story/",
+   "source": "GMA News",
+   "sourceId": "gma",
+   "category": "news",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 10:20:41 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "DOH: 3 dead as fireworks-related injuries surged to 802",
@@ -552,24 +929,24 @@
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 1,
+   "rank": 5,
    "extra": {
     "published": "Sat, 02 Jan 2027 08:44:29 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "title": "US, Israel launch new airstrikes against Iran in major escalation of conflict",
    "url": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
    "source": "GMA News",
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 2,
+   "rank": 6,
    "extra": {
     "published": "Sat, 02 Jan 2027 07:50:51 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Explosions heard in Tehran, other Iranian cities",
@@ -578,11 +955,11 @@
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 3,
+   "rank": 7,
    "extra": {
     "published": "Sat, 02 Jan 2027 07:37:08 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "248 fireworks-related injuries logged in Manila LGU hospitals",
@@ -591,11 +968,11 @@
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 4,
+   "rank": 8,
    "extra": {
     "published": "Sat, 02 Jan 2027 07:31:55 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "US, Israel launch fresh strikes on Iran -- report",
@@ -604,11 +981,11 @@
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 5,
+   "rank": 9,
    "extra": {
     "published": "Sat, 02 Jan 2027 06:56:43 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Cuba says drones built at bombed military site were strictly for defense",
@@ -617,193 +994,154 @@
    "sourceId": "gma",
    "category": "news",
    "region": "PH",
-   "rank": 6,
+   "rank": 10,
    "extra": {
     "published": "Sat, 02 Jan 2027 05:01:33 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Germany debates ban after fireworks kill two over New Year",
-   "url": "https://www.gmanetwork.com/news/topstories/world/1014341/germany-debates-ban-after-fireworks-kill-two-over-new-year/story/",
-   "source": "GMA News",
-   "sourceId": "gma",
-   "category": "news",
-   "region": "PH",
-   "rank": 7,
-   "extra": {
-    "published": "Sat, 02 Jan 2027 04:30:00 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "24-anyos na rider, patay nang bumangga sa bangketa at tumama sa poste; helmet na suot, nabiyak",
-   "url": "https://www.gmanetwork.com/news/balitambayan/promdi/1014339/24-anyos-na-rider-patay-nang-bumangga-sa-bangketa-at-tumama-sa-poste-helmet-na-suot-nabiyak/story/",
-   "source": "GMA News",
-   "sourceId": "gma",
-   "category": "news",
-   "region": "PH",
-   "rank": 8,
-   "extra": {
-    "published": "Sat, 02 Jan 2027 01:18:40 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "PCSO Lotto Results: P500-M Ultra Lotto jackpot remains unclaimed in first 2027 draw",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1014338/pcso-lotto-results-p500-m-ultra-lotto-jackpot-remains-unclaimed-in-first-2027-draw/story/",
-   "source": "GMA News",
-   "sourceId": "gma",
-   "category": "news",
-   "region": "PH",
-   "rank": 9,
-   "extra": {
-    "published": "Sat, 02 Jan 2027 01:07:44 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Babaeng hinahanap umano ang fiance na 'di tumupad sa kanilang usapan, inaresto dahil sa pagpapaputok ng baril",
-   "url": "https://www.gmanetwork.com/news/balitambayan/promdi/1014337/babaeng-hinahanap-umano-ang-fiance-na-di-tumupad-sa-kanilang-usapan-inaresto-dahil-sa-pagpapaput/story/",
-   "source": "GMA News",
-   "sourceId": "gma",
-   "category": "news",
-   "region": "PH",
-   "rank": 10,
-   "extra": {
-    "published": "Sat, 02 Jan 2027 00:33:34 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Senior nabbed in QC for firing gun during New Year revelry",
-   "url": "https://cebudailynews.inquirer.net/799116/senior-nabbed-in-qc-for-firing-gun-during-new-year-revelry",
+   "title": "Ambulance struck by a firecracker on New Year’s Eve",
+   "url": "https://newsinfo.inquirer.net/2366422/ambulance-struck-by-a-firecracker-on-new-years-eve",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 1,
    "extra": {
-    "published": "Sat, 02 Jan 2027 08:37:00 +0800"
+    "published": "Sat, 02 Jan 2027 15:25:50 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "President Trump: US, Israel have launched joint campaign against Iran",
-   "url": "https://globalnation.inquirer.net/354455/president-trump-us-israel-have-launched-joint-campaign-against-iran",
+   "title": "NBA: Paul George scores 33 as Celtics top Jazz for 14th straight win",
+   "url": "https://sports.inquirer.net/713454/nba-paul-george-scores-33-as-celtics-top-jazz-for-14th-straight-win",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 2,
    "extra": {
-    "published": "Sat, 02 Jan 2027 08:10:47 +0800"
+    "published": "Sat, 02 Jan 2027 15:17:50 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Gaballo sends Ioka to retirement after Dec. 31 stunner",
-   "url": "https://cebudailynews.inquirer.net/799121/gaballo-sends-ioka-to-retirement-after-dec-31-stunner",
+   "title": "NBA: Mavericks turn back Rockets despite missing all 5 usual starters",
+   "url": "https://sports.inquirer.net/713451/nba-mavericks-turn-back-rockets-despite-missing-all-5-usual-starters",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 3,
    "extra": {
-    "published": "Sat, 02 Jan 2027 07:53:00 +0800"
+    "published": "Sat, 02 Jan 2027 15:14:13 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Iran state-run broadcaster: Missiles have been fired at 'enemy targets'",
-   "url": "https://globalnation.inquirer.net/354450/iran-state-run-broadcaster-missiles-have-been-fired-at-enemy-targets",
+   "title": "NBA: LeBron gets another triple-double as 76ers beat Bucks",
+   "url": "https://sports.inquirer.net/713446/nba-lebron-gets-another-triple-double-as-76ers-beat-bucks",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 4,
    "extra": {
-    "published": "Sat, 02 Jan 2027 07:40:59 +0800"
+    "published": "Sat, 02 Jan 2027 15:11:02 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Jose Manalo gets emotional recalling surgery for blood clot in head",
-   "url": "https://cebudailynews.inquirer.net/799091/jose-manalo-gets-emotional-recalling-surgery-for-blood-clot-in-head",
+   "title": "Pag-IBIG 4PH socialized housing financing jumps 13x to ₱16.2B in 2026",
+   "url": "https://cebudailynews.inquirer.net/799201/pag-ibig-4ph-socialized-housing-financing-jumps-13x-to-%e2%82%b116-2b-in-2026",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 5,
    "extra": {
-    "published": "Sat, 02 Jan 2027 07:09:00 +0800"
+    "published": "Sat, 02 Jan 2027 15:10:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-   "url": "https://globalnation.inquirer.net/354444/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+   "title": "Salceda warns vs panic buying, fuel hoarding amid Iran strikes",
+   "url": "https://newsinfo.inquirer.net/2366420/no-ph-fuel-supply-disruption-amid-new-us-attacks-on-iran-pllo",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 6,
    "extra": {
-    "published": "Sat, 02 Jan 2027 07:01:18 +0800"
+    "published": "Sat, 02 Jan 2027 15:05:38 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Woman arrested after failed engagement in Iligan; pistol seized",
-   "url": "https://cebudailynews.inquirer.net/799082/woman-arrested-after-failed-engagement-in-iligan-pistol-seized",
+   "title": "Cayetano seeks redemption from controversial ‘mistrial’ vote — analyst",
+   "url": "https://newsinfo.inquirer.net/2366411/cayetano-seeks-redemption-from-controversial-mistrial-vote-analyst",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 7,
    "extra": {
-    "published": "Sat, 02 Jan 2027 06:34:00 +0800"
+    "published": "Sat, 02 Jan 2027 14:58:16 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "New Year's storm batters California with drenching rains, tornadoes",
-   "url": "https://globalnation.inquirer.net/354435/new-years-storm-batters-california-with-drenching-rains-tornadoes",
+   "title": "LOOK: Maris Racal gets cozy with mystery man",
+   "url": "https://entertainment.inquirer.net/696215/look-maris-racal-gets-cozy-with-mystery-man",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 8,
    "extra": {
-    "published": "Sat, 02 Jan 2027 06:33:00 +0800"
+    "published": "Sat, 02 Jan 2027 14:50:57 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Daily Gospel, Jan. 2, 2027",
-   "url": "https://cebudailynews.inquirer.net/799070/daily-gospel-jan-2-2027",
+   "title": "Kathryn Bernardo rings in 2027 with Mark Alcala, family",
+   "url": "https://cebudailynews.inquirer.net/799153/kathryn-bernardo-rings-in-2027-with-mark-alcala-family",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 9,
    "extra": {
-    "published": "Sat, 02 Jan 2027 06:00:00 +0800"
+    "published": "Sat, 02 Jan 2027 14:49:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
-   "title": "Public, shops reminded: Don’t embarrass PWDs over card",
-   "url": "https://newsinfo.inquirer.net/2366333/public-shops-reminded-dont-embarrass-pwds-over-card",
+   "title": "VP Sotto on US-Iran war: Brace for economic repercussions",
+   "url": "https://newsinfo.inquirer.net/2366413/vp-sotto-on-us-iran-war-brace-for-economic-repercussions",
    "source": "Inquirer.net",
    "sourceId": "inquirer",
    "category": "news",
    "region": "PH",
    "rank": 10,
    "extra": {
-    "published": "Sat, 02 Jan 2027 05:55:27 +0800"
+    "published": "Sat, 02 Jan 2027 14:48:51 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "11-year-old boy among 2 fireworks deaths; DOH logs 802 injuries",
+   "url": "https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries",
+   "source": "Philstar",
+   "sourceId": "philstar",
+   "category": "news",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "published": "Sat, 2 Jan 2027 11:16:00 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Ombudsman filed 81 cases amid flood control probe in 2026",
@@ -812,11 +1150,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 1,
+   "rank": 2,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "3 water agencies face abolition if Senate bill becomes law",
@@ -825,11 +1163,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 2,
+   "rank": 3,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Plunder raps eyed vs PHISGOC",
@@ -838,11 +1176,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 3,
+   "rank": 4,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Panelo: In God’s time, we will win the war",
@@ -851,11 +1189,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 4,
+   "rank": 5,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Sara makes history as first impeached VP",
@@ -864,11 +1202,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 5,
+   "rank": 6,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Cebu archbishop: Algorithms don’t decide who to love, hate",
@@ -877,11 +1215,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 6,
+   "rank": 7,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Ping’s 2027 wish: May they choke on ‘pork’",
@@ -890,11 +1228,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 7,
+   "rank": 8,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Air quality hits emergency levels on New Year",
@@ -903,11 +1241,11 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 8,
+   "rank": 9,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "3 New Year babies delivered at Manila’s Fabella hospital",
@@ -916,24 +1254,115 @@
    "sourceId": "philstar",
    "category": "news",
    "region": "PH",
-   "rank": 9,
-   "extra": {
-    "published": "Sat, 2 Jan 2027 00:00:00 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Higher gas prices seen next week; rollback for diesel",
-   "url": "https://www.philstar.com/headlines/2027/01/02/2580445/higher-gas-prices-seen-next-week-rollback-diesel",
-   "source": "Philstar",
-   "sourceId": "philstar",
-   "category": "news",
-   "region": "PH",
    "rank": 10,
    "extra": {
     "published": "Sat, 2 Jan 2027 00:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "US restricts China’s access to AI chips following Nvidia scandal",
+   "url": "https://www.rappler.com/technology/us-restrict-china-access-ai-chips-nvidia-scandal/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 1,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 15:19:49 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
+   "url": "https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 2,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 13:05:29 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "Are the Villars saying goodbye to Starmall EDSA Shaw?",
+   "url": "https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 3,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 13:05:25 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "California storm disrupts New Year’s Day celebrations, triggers floods and mudslides",
+   "url": "https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 4,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 12:21:37 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "url": "https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 5,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 11:28:28 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "LIST: January 2027 special non-working days in PH provinces, cities, towns",
+   "url": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 6,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 11:19:10 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "url": "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 7,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 09:22:14 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
+  },
+  {
+   "title": "[Vantage Point] Nuvali’s malls: Who pays for progress?",
+   "url": "https://www.rappler.com/voices/thought-leaders/nuvali-sm-ayala-malls-who-pays-for-traffic-progress/",
+   "source": "Rappler",
+   "sourceId": "rappler",
+   "category": "news",
+   "region": "PH",
+   "rank": 8,
+   "extra": {
+    "published": "Sat, 02 Jan 2027 09:02:00 +0800"
+   },
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Sotto vows he won’t be a burden to Marcos | The wRap",
@@ -942,11 +1371,11 @@
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
-   "rank": 1,
+   "rank": 9,
    "extra": {
     "published": "Fri, 01 Jan 2027 22:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
@@ -955,115 +1384,11 @@
    "sourceId": "rappler",
    "category": "news",
    "region": "PH",
-   "rank": 2,
+   "rank": 10,
    "extra": {
     "published": "Fri, 01 Jan 2027 20:00:00 +0800"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Pope warns against ‘worship of power’ in New Year homily",
-   "url": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 3,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 19:00:00 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-   "url": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 4,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 17:59:59 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
-   "url": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 5,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 17:50:57 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "In 2027, higher PhilHealth benefit package for HIV takes effect",
-   "url": "https://www.rappler.com/philippines/hiv-higher-philhealth-benefit-package-takes-effect/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 6,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 17:15:19 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Why Philippine literary institutions still ignore early digital archives",
-   "url": "https://www.rappler.com/voices/thought-leaders/philippine-literary-institutions-ignore-early-digital-archives/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 7,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 16:30:22 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
-   "url": "https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 8,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 16:10:11 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "2026: The year the Lopez empire was redrawn",
-   "url": "https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 9,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 14:26:44 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
-  },
-  {
-   "title": "Hello, 2027! New Year celebrations around the world, in photos",
-   "url": "https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/",
-   "source": "Rappler",
-   "sourceId": "rappler",
-   "category": "news",
-   "region": "PH",
-   "rank": 10,
-   "extra": {
-    "published": "Fri, 01 Jan 2027 13:13:37 +0800"
-   },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "USD/PHP 64.34",
@@ -1076,7 +1401,7 @@
    "extra": {
     "rate": 64.338199
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -1089,7 +1414,7 @@
    "extra": {
     "published": "2027-01-01T16:55:18-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Google raises Pixel 11 prices by up to $350",
@@ -1102,7 +1427,7 @@
    "extra": {
     "published": "2027-01-01T13:03:32-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -1115,7 +1440,7 @@
    "extra": {
     "published": "2027-01-01T11:56:47-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -1128,7 +1453,7 @@
    "extra": {
     "published": "2026-12-30T12:29:23-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Meet the new tech laws of 2027",
@@ -1141,7 +1466,7 @@
    "extra": {
     "published": "2026-12-23T17:19:03-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "What to expect at CES 2027",
@@ -1154,7 +1479,7 @@
    "extra": {
     "published": "2027-01-01T08:25:37-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -1167,7 +1492,7 @@
    "extra": {
     "published": "2026-12-31T14:24:54-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "2026: a year in art on The Verge",
@@ -1180,7 +1505,7 @@
    "extra": {
     "published": "2026-12-30T11:18:28-05:00"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "How to regain control of your feed if you’re sticking with social media",
@@ -1193,7 +1518,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 18:00:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "SPACs are back, and robot makers are lining up to use them",
@@ -1206,7 +1531,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 17:00:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "The government squeezes in one more startup stake before 2027",
@@ -1219,7 +1544,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 00:27:13 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "AI is coming up with math that even experts find strange",
@@ -1232,7 +1557,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 19:27:58 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -1245,7 +1570,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 18:30:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
@@ -1258,7 +1583,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 18:13:23 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
@@ -1271,7 +1596,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 16:10:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
@@ -1284,7 +1609,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 16:00:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
@@ -1297,7 +1622,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 19:01:50 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Bacterial debris can reset cells' internal clocks",
@@ -1310,7 +1635,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 17:01:02 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
@@ -1323,7 +1648,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 16:21:15 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Disney rings in the new year with full trailer for Ahsoka S2",
@@ -1336,7 +1661,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 14:11:07 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Strange prehistoric squid was the chunkiest of its kind",
@@ -1349,7 +1674,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 13:00:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -1362,7 +1687,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 12:00:59 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -1375,7 +1700,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 13:00:55 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "The best cars Ars Technica drove in 2026",
@@ -1388,7 +1713,7 @@
    "extra": {
     "published": "Thu, 31 Dec 2026 12:00:03 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
@@ -1401,7 +1726,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 22:10:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
@@ -1414,7 +1739,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 19:29:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
@@ -1427,7 +1752,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 18:53:21 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
@@ -1440,7 +1765,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 18:46:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "K-Pop Star Rain Plays Yangon on New Year’s Eve, Agency Insists Myanmar Concert Had No Political Aim",
@@ -1453,7 +1778,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 17:28:30 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year’s Eve: Celeb Red Carpet Photos (December 2026)",
@@ -1466,7 +1791,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 17:20:10 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
@@ -1479,7 +1804,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 17:00:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   },
   {
    "title": "The Most Anticipated Films of 2027",
@@ -1492,7 +1817,7 @@
    "extra": {
     "published": "Fri, 01 Jan 2027 16:15:00 +0000"
    },
-   "fetchedAt": "2027-01-02T00:52:07+00:00"
+   "fetchedAt": "2027-01-02T07:27:23+00:00"
   }
  ]
 }
